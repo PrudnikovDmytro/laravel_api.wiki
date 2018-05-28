@@ -1,4 +1,4 @@
-<p>git clone git@github.com:PrudnikovDmytro/laravel_api.git</p>
+<p>git clone https://github.com/PrudnikovDmytro/laravel_api.git</p>
 <p>composer update</p>
 <p>php artisan migrate</p>
 <br />
