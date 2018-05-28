@@ -39,6 +39,8 @@ PUSHER_APP_SECRET=
 PUSHER_APP_CLUSTER=mt1
 </p>
 <p>php artisan migrate</p>
+<p>sudo chgrp -R www-data storage bootstrap/cache</p>
+<p>sudo chmod -R ug+rwx storage bootstrap/cache</p>
 <br />
 <p>Command you use to set up the cron job to run every 2 days at 23:47.<p>
 <p>47 23 */2 * *  php artisan sum</p>
