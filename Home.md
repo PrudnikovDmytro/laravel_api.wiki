@@ -2,7 +2,7 @@
 <p>cd laravel_api</p>
 <p>Change root directory to ../laravel_api/public</p>
 <p>composer update</p>
-<p>mv .env.example .env</p>
+<p>cp .env.example .env</p>
 <p>php artisan key:generate</p>
 <p>Change DB Connection Parameters in .env</p>
 <p>php artisan migrate</p>
